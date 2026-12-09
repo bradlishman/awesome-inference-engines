@@ -57,6 +57,7 @@ These projects deliberately optimize a narrower combination of model architectur
 
 - [1bit engine](https://github.com/1bit-MONSTER/engine) - Local LLM server for AMD Ryzen AI MAX+ 395 (Strix Halo), using an HRX/llama.cpp GPU route and a separate XDNA 2 NPU engine inside AMD's Lemonade Server.
 - [AngelSpec](https://github.com/Tencent/AngelSpec) - Tencent Hunyuan framework for training speculative-decoding draft models, including the DFly2 drafter that reuses a target's sparse KV cache and indexer selections.
+- **[HL-HexCore](https://github.com/HappyLite-AI/HL-HexCore)** — Paged, prefix-sharing, quantized (FP16/INT4/INT2) KV-cache + CUDA attention engine in C++20. Measured **1.78× faster INT4 decode** and **4–8× KV capacity** vs FP16 on Tesla T4 — [public reproducible benchmarks](https://github.com/HappyLite-AI/HL-HexCore/blob/main/benchmarks/STATUS.md) (Colab/Kaggle), FlashInfer-Bench submissions in review.
 - [Avalon](https://github.com/freriadoc/Avalon) - Fork of llama.cpp tuned for Qwen3.8-Flash-Next, with host/GPU expert caching and an emphasis on AMD/ROCm.
 - [Basalt](https://github.com/jesdga95/basalt) - Blackwell-focused local engine with Qwen and DeepSeek model paths and host-resident MoE experts.
 - [DeepInfer](https://github.com/deepseek-ai/DeepInfer) - DeepSeek's model-specific offline inference framework with optimized kernels, expert parallelism, asynchronous scheduling, and DSpark verification.
