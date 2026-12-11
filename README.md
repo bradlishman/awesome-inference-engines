@@ -162,6 +162,7 @@ These projects deliberately optimize a narrower combination of model architectur
 
 These are **building blocks**, not necessarily complete inference servers. They matter because several engines share or extend their computation primitives.
 
+- [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) - SGLang add-on for DFlash verification and Gated DeltaNet accepted-prefix state replay on supported NVIDIA GPUs and Qwen model routes.
 - [Candle](https://github.com/huggingface/candle) - Rust tensor framework with efficient local model inference implementations.
 - [CTranslate2](https://github.com/OpenNMT/CTranslate2) - Optimized Transformer inference runtime, widely useful for translation and speech workloads.
 - [FlashInfer](https://github.com/flashinfer-ai/flashinfer) - GPU attention, GEMM, and MoE kernel library and generator for inference engines.
